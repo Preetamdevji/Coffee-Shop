@@ -1,0 +1,70 @@
+import {
+  ArrowRight,
+  Award,
+  BarChart2,
+  CheckCircle2,
+  ChevronDown,
+  Clock,
+  Coffee,
+  Cookie,
+  Globe,
+  Heart,
+  Leaf,
+  Mail,
+  MapPin,
+  Minus,
+  Music,
+  Package,
+  Phone,
+  Plus,
+  Rss,
+  Search,
+  Send,
+  Share2,
+  Shield,
+  Star,
+  Target,
+  TrendingUp,
+  Users,
+  X,
+  type LucideProps,
+} from "lucide-react";
+import type { ComponentType } from "react";
+
+export const ICON_MAP = {
+  ArrowRight,
+  Award,
+  BarChart2,
+  CheckCircle2,
+  ChevronDown,
+  Clock,
+  Coffee,
+  Cookie,
+  Globe,
+  Heart,
+  Leaf,
+  Mail,
+  MapPin,
+  Minus,
+  Music,
+  Package,
+  Phone,
+  Plus,
+  Rss,
+  Search,
+  Send,
+  Share2,
+  Shield,
+  Star,
+  Target,
+  TrendingUp,
+  Users,
+  X,
+} as const satisfies Record<string, ComponentType<LucideProps>>;
+
+export type IconName = keyof typeof ICON_MAP;
+
+/** Renders a lucide icon by name string. Returns null for unknown names. */
+export function getIcon(name: string): ComponentType<LucideProps> | null {
+  return (ICON_MAP as Record<string, ComponentType<LucideProps>>)[name] ?? null;
+}

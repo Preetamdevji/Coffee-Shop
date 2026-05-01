@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#F5F5F4"/>
+  <rect x="1" y="1" width="1198" height="673" fill="none" stroke="#E7E5E4" stroke-width="2"/>
+  <rect x="380" y="180" width="440" height="315" rx="20" fill="#FEF3C7" stroke="#FDE68A" stroke-width="1.5"/>
+  <!-- Coffee cup -->
+  <g transform="translate(530,240)">
+    <path d="M10 36 Q10 26 20 26 L120 26 Q130 26 130 36 L118 110 Q118 120 108 120 L32 120 Q22 120 22 110 Z" fill="#7C2D12"/>
+    <rect x="118" y="36" width="30" height="44" rx="15" fill="none" stroke="#7C2D12" stroke-width="8"/>
+    <path d="M32 132 L108 132" stroke="#7C2D12" stroke-width="8" stroke-linecap="round"/>
+    <path d="M36 14 Q46 0 56 14" stroke="#EA580C" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M70 14 Q80 0 90 14" stroke="#EA580C" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+  <text x="600" y="450" font-family="system-ui,sans-serif" font-size="28" fill="#1C1917" text-anchor="middle" font-weight="700">Roasted &amp; Co</text>
+  <text x="600" y="490" font-family="system-ui,sans-serif" font-size="16" fill="#78716C" text-anchor="middle">Specialty Coffee — Est. 2018</text>
+</svg>
